@@ -4,7 +4,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>org.htmlunit</groupId>
     <artifactId>htmlunit-core-js</artifactId>
-    <version>5.3.0-legado.3</version>
+    <version>5.3.0-legado.5</version>
     <name>HtmlUnit JavaScript Engine</name>
     <organization>
         <name>HtmlUnit</name>
@@ -14,6 +14,8 @@
     <description>HtmlUnit adaptation of Mozilla Rhino Javascript engine for Java. Changes are documented by a diff (rhinoDiff.txt) contained in the generated jar files.</description>
     <url>https://github.com/HtmlUnit/htmlunit-core-js</url>
     <properties>
+        <!-- Build with skybbk1001/htmlunit-rhino-fork at the matching release revision. -->
+        <legado.rhino.revision>f2e4063c1d89e99963de1d665ad2c6c2815c4d37</legado.rhino.revision>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.build.timestamp.format>yyyy-MM-dd HH:mm</maven.build.timestamp.format>
 
